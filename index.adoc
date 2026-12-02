@@ -1,4 +1,8 @@
 = Test document
+
+== Introduction
+
+
 :imagesdir: img
 :toc:
 
@@ -7,6 +11,7 @@
 === Section level 2
 
 ==== Section level 3
+
 
 == Inline formatting
 
@@ -30,9 +35,14 @@ _italic text_
 
 // link:https://example.com[External link]
 
+// link:https://youtube.com[YouTube link]
+
 == Image
 
+Use the appropriate *Screenshot* to illustrate the content.
+
 image::Photo.png[Alt text,width=600]
+
 
 == Code block
 
@@ -51,4 +61,10 @@ git commit -m "Update documentation"
 |git status |Show repository changes
 
 |git pull |Get the latest changes
+
+|git switch main |Switch to the main branch
+
+|git add . |Stage all changes
+
+|git switch -c new-branch |Create and switch to a new branch
 |===
