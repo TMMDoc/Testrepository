@@ -1,4 +1,9 @@
 = Test document
+
+== Introduction
+
+Mainly the documents contains *Table of contents*, *Headings*, *Inline formatting*, *Lists*, *Links*, *Image*, *Code block*, *Table* and *FAQs*.
+
 :imagesdir: img
 :toc:
 
@@ -7,6 +12,7 @@
 === Section level 2
 
 ==== Section level 3
+
 
 == Inline formatting
 
@@ -20,9 +26,11 @@ _italic text_
 
 * First unordered item
 * Second unordered item
+* Third unordered item
 
 . First numbered item
 . Second numbered item
+. Third numbered item
 
 == Links
 
@@ -32,7 +40,10 @@ _italic text_
 
 == Image
 
+Use the appropriate *Screenshot* to illustrate the content.
+
 image::Photo.png[Alt text,width=600]
+
 
 == Code block
 
@@ -51,4 +62,12 @@ git commit -m "Update documentation"
 |git status |Show repository changes
 
 |git pull |Get the latest changes
+
+|git switch main |Switch to the main branch
+
+|git add . |Stage all changes
+
+|git switch -c new-branch |Create and switch to a new branch
 |===
+
+== FAQs
