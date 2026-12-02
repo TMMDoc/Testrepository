@@ -2,7 +2,6 @@
 
 == Introduction
 
-Mainly the documents contains *Table of contents*, *Headings*, *Inline formatting*, *Lists*, *Links*, *Image*, *Code block*, *Table* and *FAQs*.
 
 :imagesdir: img
 :toc:
@@ -26,17 +25,17 @@ _italic text_
 
 * First unordered item
 * Second unordered item
-* Third unordered item
 
 . First numbered item
 . Second numbered item
-. Third numbered item
 
 == Links
 
 
 
 // link:https://example.com[External link]
+
+// link:https://youtube.com[YouTube link]
 
 == Image
 
@@ -69,5 +68,3 @@ git commit -m "Update documentation"
 
 |git switch -c new-branch |Create and switch to a new branch
 |===
-
-== FAQs
