@@ -1,0 +1,15 @@
+= Training Session
+:imagesdir: img
+
+The session is covers the basics of using Git for version control.
+
+== Topics
+
+* Introduction to Git
+* Git Installation
+* Basic Git Commands
+* Branching and Merging
+* Collaboration with Git
+* Best Practices
+
+image:RepoImage.png[Repository Image]
