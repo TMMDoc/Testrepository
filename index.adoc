@@ -2,7 +2,7 @@
 :imagesdir: img
 :toc:
 
-== Headings
+== Headings2
 
 === Section level 2
 
