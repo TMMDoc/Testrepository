@@ -114,8 +114,40 @@ image::Branch Name.png[Branch Name]
 NOTE: img, context.txt, index.adoc, workflow.adoc, and workflow.pdf files are present in the *Work* folder. The user can make changes in the *AsciiDoc* file as per the requirement. The user can edit in the *index.adoc* file, and the changes will be reflected in the *workflow.pdf* file. The user can also add the *image* in the *img* folder and can use it in the *AsciiDoc* file. The user can also add the *context.txt* file in the *Work* folder and can use it in the *AsciiDoc* file.
 
 As per the document has been updated, +
-Click the *File Save*.
+Click the *File Save*. +
+Open the ``Command Prompt`` and type the command *git status* to check the changes made in the *AsciiDoc* file, +
 
+Enter the command *git add .*, +
+The application displays the confirmation message as shown below, +
+
+image::Add.png[Add Changes]
+
+Enter the command *git commit -m "Updated the document"*, +
+
+image::Commit.png[Commit Changes]
+
+Enter the command *git push*, the command prompt displays the confirmation message as shown below, +
+
+image::push.png[push Changes]
+
+The git push command displays the confirmation message, +
+Once the *Push* command is executed, the user can check the changes in the *GitHub Repository* by clicking the *Commits* button, +
+
+image::Git Commit.png[Commits]
+
+Click the *Compare & pull request* button, +
+The application opens the *Open a pull request* window as shown below, +
+
+image::Final Screenshot.png[Pull Request]
+
+NOTE: The user can enter the *Title* and *Description* in the respective fields, +
+
+Click the *Create pull request* button, +
+The application opens the *Pull request* window as shown below, +
+
+image::Pull request final.png[assignee]
+
+Select the *Reviewer* from the list.
 
 
 
