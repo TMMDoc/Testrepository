@@ -11,12 +11,12 @@ Git is a distributed *Version Control System* that allows multiple developers to
 Enter the url in to browser // https://github.com/[GitHub Login Access Request]. +
 The application opens as shown below,
 
-image::Login Ss.png[sign in to GitHub]
+image::LoginSs.png[Login]
 
 Click the *Sign up* button, +
 The Sign up page opens as shown below, +
 
-image::Sign Ss2.png[sign in to GitHub]
+image::Signss2.png[sign up]
 
 The Create account application opens as shown below, +
 Enter the *Email* address, *Password*, and *Username* in the respective fields, +
@@ -27,7 +27,7 @@ Click the drop-down and select the *Your Country/Region*, +
 Click the *Email preferences* check box, +
 Click the *Create account* button, +
 
-image::Sign ss3.png[Sign in to GitHub]
+image::Signss3.png[sign up]
 
 Entered the registered *Email* address and *Password* in the respective fields, +
 Click the *Sign in* button, +
@@ -41,21 +41,21 @@ Select the required *repository* from the list under the Top Repositories sectio
 
 NOTE: The user can create the *New Repository* by clicking the *Add icon (+)* on the top right corner of the page, the drop-down menu opens as shown below,
 
-image::Repo Creation.png[Repository Creation]
+image::RepoCreation.png[Repository Creation]
 
 NOTE: Here the user select from the list of repositories (from existing repository),
 
 Click the *TMMDoc/Testrepository*, +
 The application opens the *TMMDoc/Testrepository* window displays as shown below, +
 
-image::Repo Window.png[Repository]
+image::RepoWindow.png[repository Window]
 
 === GitHub Repository Cloning and Workflow process
 
 Click the *Code* button drop-down, +
 The pop-up window opens as shown below, +
 
-image::cloning.png[Clone Repository]
+image::cloning.png[Clone]
 
 *Copy url to clipboard* by clicking the copy to clipboard, +
 
@@ -66,14 +66,14 @@ In the *Local Drive c* create a folder with the name as *Work*, +
 image::Folder.png[Creating Folder]
 
 Type the *Command Prompt* *(cmd)* in the search bar (Address bar), +
-CLick *Enter*, +
+Click *Enter*, +
 The *Command Prompt* window opens as shown below, +
 
-image::clonning repo.png[Paste url in command prompt]
+image::clonningrepo.png[clone]
 
 Type the command *git clone* and paste the *copied url* in the command prompt as shown below, +
 
-image::clonning repo 2.png[Cloning Repository]
+image::Clonningrepo2.png[clonerepo]
 
 The application displays the confirmation message as shown below, +
 
@@ -87,19 +87,19 @@ image::branch.png[Creating Branch]
 
 The application displays the confirmation message *(New Branch)* as shown below, +
 
-image::New Branch.png[New Branch]
+image::NewBranch.png[new Branch]
 
 NOTE: The user can check the *Status* name by typing the command *git status* in the command prompt as shown below, +
 
 image::Status.png[Status Check]
 
-Once the *Branch* is created, the user can open the *AsciiDoc* file by using the command *Code .*. +
+Once the *Branch* is created, the user can open the *AsciiDoc* file by using the command *Code*. +
 
-image::Ascii Editor.png[Editor]
+image::AsciiEditor.png[AsciiDoc Editor]
 
 The application opens the *AsciiDoc* file in the *Visual Studio Code* as shown below, +
 
-image::Ascii Editor 1.png[Editor]
+image::AsciiEditor1.png[asciDoc Editor]
 
 Click the *Restricted Mode* button, +
 The *Workspace Trust* pop-up window opens as shown below, +
@@ -109,15 +109,15 @@ image::Trust.png[Trust Workspace]
 The user can view in the *Restricted Mode* option, click the *Trust* button, +
 While clicking the *Trust* button, the AsciiDoc Editor opens, based on the *Branch Name* created by the user, +
 
-image::Branch Name.png[Branch Name]
+image::BranchName.png[branch Name]
 
 NOTE: img, context.txt, index.adoc, workflow.adoc, and workflow.pdf files are present in the *Work* folder. The user can make changes in the *AsciiDoc* file as per the requirement. The user can edit in the *index.adoc* file, and the changes will be reflected in the *workflow.pdf* file. The user can also add the *image* in the *img* folder and can use it in the *AsciiDoc* file. The user can also add the *context.txt* file in the *Work* folder and can use it in the *AsciiDoc* file.
 
 As per the document has been updated, +
 Click the *File Save*. +
+Enter the command *git bento.*
 Open the ``Command Prompt`` and type the command *git status* to check the changes made in the *AsciiDoc* file, +
-
-Enter the command *git add .*, +
+Enter the command *git add*, +
 The application displays the confirmation message as shown below, +
 
 image::Add.png[Add Changes]
@@ -133,19 +133,19 @@ image::push.png[push Changes]
 The git push command displays the confirmation message, +
 Once the *Push* command is executed, the user can check the changes in the *GitHub Repository* by clicking the *Commits* button, +
 
-image::Git Commit.png[Commits]
+image::GitCommit.png[git Commit]
 
 Click the *Compare & pull request* button, +
 The application opens the *Open a pull request* window as shown below, +
 
-image::Final Screenshot.png[Pull Request]
+image::FinalScreenshot.png[final Screenshot]
 
 NOTE: The user can enter the *Title* and *Description* in the respective fields, +
 
 Click the *Create pull request* button, +
 The application opens the *Pull request* window as shown below, +
 
-image::Pull request final.png[assignee]
+image::Pullrequestfinal.png[pull request]
 
 Select the *Reviewer* from the list.
 
