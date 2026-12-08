@@ -1,43 +1,43 @@
 = Git functionality and the workflow
-:Imagesdir: img
-:Icons: font
+:imagesdir: img
+:icons: font
 
 == About git
 
 Git is a distributed *Version Control System* that allows multiple developers to work on a project simultaneously. It tracks *changes to files and enables collaboration through branching and merging*.
 
-=== GitHub login access request
+== GitHub login access request
 
-Enter the url in to browser https://github.com/[GitHub Login Access Request]. +
+* Enter the url in to browser https://github.com/[GitHub Login Access Request]. +
 The application opens as shown below.
 
 image::LoginSs.png[Login]
 
-Click the *Sign up* button, +
+* Click the *Sign up* button, +
 The Sign up page opens as shown below. +
 
 image::Signss2.png[sign up]
 
 The Create account application opens as shown below, +
-Enter the *Email* address, *Password*, and *Username* in the respective fields. +
+* Enter the *Email* address, *Password*, and *Username* in the respective fields. +
 
 NOTE: The *Username* should be unique and not already taken by another user, Username may only contain alphanumeric characters or single hyphens, and cannot begin or end with a hyphen. +
 
-Click the drop-down and select the *Your Country/Region*. +
-Click the *Email preferences* check box. +
-Click the *Create account* button. +
+* Click the drop-down and select the *Your Country/Region*. +
+* Click the *Email preferences* check box. +
+* Click the *Create account* button. +
 
 image::Signss3.png[sign up]
 
-Entered the registered *Email* address and *Password* in the respective fields, +
-Click the *Sign in* button. +
+* Entered the registered *Email* address and *Password* in the respective fields, +
+* Click the *Sign in* button. +
 The application displays the git dashboard page shown below, +
 
 image::Dashboard.png[Dashboard]
 
-=== GitHub repository creation
+== GitHub repository creation
 
-Select the required *repository* from the list under the Top Repositories section.
+* Select the required *repository* from the list under the Top Repositories section.
 
 NOTE: The user can create the *New Repository* by clicking the *Add icon (+)* on the top right corner of the page, the drop-down menu opens as shown below.
 
@@ -45,108 +45,112 @@ image::RepoCreation.png[Repository Creation]
 
 NOTE: Here the user select from the list of repositories (from existing repository).
 
-Click the *TMMDoc/Testrepository*. +
+* Click the *TMMDoc/Testrepository*. +
 The application opens the *TMMDoc/Testrepository* window displays as shown below, +
 
 image::RepoWindow.png[repository Window]
 
-=== GitHub repository cloning and workflow process
+== GitHub repository cloning and workflow process
 
-==== Code
+=== Code
 
-Click the *Code* button drop-down, +
+* Click the *Code* button drop-down, +
 The pop-up window opens as shown below. +
 
 image::cloning.png[Clone]
 
 *Copy url to clipboard* by clicking the copy to clipboard. +
 
-=== GitHub repository cloning in local system
+== GitHub repository cloning in local system
 
-In the *Local Drive c* create a folder with the name as *Work*. +
+* In the *Local Drive c* create a folder with the name as *Work*. +
 
 image::Folder.png[Creating Folder]
 
-Type the *Command Prompt* *(cmd)* in the search bar (Address bar), +
-Click *Enter*, +
-The *Command Prompt* window opens as shown below, +
+* Enter cmd in the File Explorer address bar to open the Command Prompt, click *Enter*. +
+The *Command Prompt* window opens as shown below. +
 
 image::clonningrepo.png[clone]
 
-Type the command *git clone* and paste the *copied url* in the command prompt as shown below, +
+* Type the command *_git clone_* and paste the *copied url* in the command prompt as shown below. +
 
 image::Clonningrepo2.png[clonerepo]
 
-The application displays the confirmation message as shown below, +
+The application displays the confirmation message as shown below. +
 
 image::confirmation.png[Confirmation Message]
 
 NOTE: The user cannot work directly in the *Main* repository. Therefore, the user needs to create a *Branch* to make changes.
 
-Type *git branch <branch_name>* *(To Create branch Name)* in the command prompt as shown below, +
+* Type *_git branch <branch_name>_* *(To Create branch Name)* in the command prompt as shown below. +
 
 image::branch.png[Creating Branch]
 
-The application displays the confirmation message *(New Branch)* as shown below, +
+The application displays the confirmation message *(New Branch)* as shown below. +
 
 image::NewBranch.png[new Branch]
 
-NOTE: The user can check the *Status* name by typing the command *git status* in the command prompt as shown below, +
+NOTE: The user can check the *Status* name by typing the command *_git status_* in the command prompt as shown below. +
 
 image::Status.png[Status Check]
 
-Once the *Branch* is created, the user can open the *AsciiDoc* file by using the command *Code*. +
+* Once the *Branch* is created, *_Code_ .* command opens the current directory in Visual Studio Code.. +
 
 image::AsciiEditor.png[AsciiDoc Editor]
 
-The application opens the *AsciiDoc* file in the *Visual Studio Code* as shown below, +
+The application opens the *AsciiDoc* file in the *Visual Studio Code* as shown below. +
 
 image::AsciiEditor1.png[asciDoc Editor]
 
-Click the *Restricted Mode* button, +
-The *Workspace Trust* pop-up window opens as shown below, +
+* Click the *Restricted Mode* button. +
+The *Workspace Trust* pop-up window opens as shown below. +
 
 image::Trust.png[Trust Workspace]
 
-The user can view in the *Restricted Mode* option, click the *Trust* button, +
-While clicking the *Trust* button, the AsciiDoc Editor opens, based on the *Branch Name* created by the user, +
+* The user can view in the *Restricted Mode* option, click the *Trust* button. +
+While clicking the *Trust* button, the AsciiDoc Editor opens, based on the *Branch Name* created by the user. +
 
 image::BranchName.png[branch Name]
 
-NOTE: img, context.txt, index.adoc, workflow.adoc, and workflow.pdf files are present in the *Work* folder. The user can make changes in the *AsciiDoc* file as per the requirement. The user can edit in the *index.adoc* file, and the changes will be reflected in the *workflow.pdf* file. The user can also add the *image* in the *img* folder and can use it in the *AsciiDoc* file. The user can also add the *context.txt* file in the *Work* folder and can use it in the *AsciiDoc* file.
+NOTE: The Work folder contains the *_img_*, *_context.txt*, *_index.adoc*, *_manifest.txt* files.The AsciiDoc **.adoc** file is mandatory. Users can create a new **.adoc** file based on their requirements. Images can be added to the img folder and used in the AsciiDoc file. The context.txt file can also be added to the Work folder and referenced in the AsciiDoc file.
 
-As per the document has been updated, +
-Click the *File Save*. +
-Enter the command *git bento.*
-Open the ``Command Prompt`` and type the command *git status* to check the changes made in the *AsciiDoc* file, +
-Enter the command *git add*, +
+As per the document has been updated. +
+
+* Click the *File Save*. +
+* Enter the command *_bento_.* +
+
+NOTE: When the user enters the `_bento_` command, the AsciiDoc files are compiled into HTML files.
+
+* Open the ``Command Prompt`` and type the command *_git _status_* to check the changes made in the *AsciiDoc* file. +
+* Enter the command *_git add_* . +
 The application displays the confirmation message as shown below, +
 
 image::Add.png[Add Changes]
 
-Enter the command *git commit -m "Updated the document"*, +
+* Enter the command *_git commit -m "Updated the document"_*. +
 
 image::Commit.png[Commit Changes]
 
-Enter the command *git push*, the command prompt displays the confirmation message as shown below, +
+* Enter the command *_git push_*, the command prompt displays the confirmation message as shown below. +
+
+NOTE: Once the *Push* command is executed, the upload the committed files from a local Git repository to a remote, the user can check the changes in the *GitHub Repository*. +
 
 image::push.png[push Changes]
 
-The git push command displays the confirmation message, +
-Once the *Push* command is executed, the user can check the changes in the *GitHub Repository*. +
+The git push command displays the confirmation message. +
 
 image::GitCommit.png[git Commit]
 
-Click the *Compare & pull request* button, +
-The application opens the *Open a pull request* window as shown below, +
+* Click the *Compare & pull request* button. +
+The application opens the *Open a pull request* window as shown below. +
 
 image::FinalScreenshot.png[final Screenshot]
 
-NOTE: The user can enter the *Title* and *Description* in the respective fields, +
+NOTE: The user can enter the *Title* and *Description* in the respective fields. +
 
-Click the *Create pull request* button, +
-The application opens the *Pull request* window as shown below, +
+* Click the *Create pull request* button. +
+The application opens the *Pull request* window as shown below. +
 
 image::Pullrequestfinal.png[pull request]
 
-Select the *Reviewer* from the list.
+* Select the *Reviewer* from the list.
