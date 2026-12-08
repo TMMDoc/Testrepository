@@ -1,67 +1,69 @@
-= Git Functionality and the Workflow
-:imagesdir: img
-:icons: font
+= Git functionality and the workflow
+:Imagesdir: img
+:Icons: font
 
-== About Git
+== About git
 
 Git is a distributed *Version Control System* that allows multiple developers to work on a project simultaneously. It tracks *changes to files and enables collaboration through branching and merging*.
 
-=== GitHub Login Access Request
+=== GitHub login access request
 
-Enter the url in to browser // https://github.com/[GitHub Login Access Request]. +
-The application opens as shown below,
+Enter the url in to browser https://github.com/[GitHub Login Access Request]. +
+The application opens as shown below.
 
 image::LoginSs.png[Login]
 
 Click the *Sign up* button, +
-The Sign up page opens as shown below, +
+The Sign up page opens as shown below. +
 
 image::Signss2.png[sign up]
 
 The Create account application opens as shown below, +
-Enter the *Email* address, *Password*, and *Username* in the respective fields, +
+Enter the *Email* address, *Password*, and *Username* in the respective fields. +
 
 NOTE: The *Username* should be unique and not already taken by another user, Username may only contain alphanumeric characters or single hyphens, and cannot begin or end with a hyphen. +
 
-Click the drop-down and select the *Your Country/Region*, +
-Click the *Email preferences* check box, +
-Click the *Create account* button, +
+Click the drop-down and select the *Your Country/Region*. +
+Click the *Email preferences* check box. +
+Click the *Create account* button. +
 
 image::Signss3.png[sign up]
 
 Entered the registered *Email* address and *Password* in the respective fields, +
-Click the *Sign in* button, +
+Click the *Sign in* button. +
 The application displays the git dashboard page shown below, +
 
 image::Dashboard.png[Dashboard]
 
-=== GitHub Repository Creation
+=== GitHub repository creation
 
 Select the required *repository* from the list under the Top Repositories section.
 
-NOTE: The user can create the *New Repository* by clicking the *Add icon (+)* on the top right corner of the page, the drop-down menu opens as shown below,
+NOTE: The user can create the *New Repository* by clicking the *Add icon (+)* on the top right corner of the page, the drop-down menu opens as shown below.
 
 image::RepoCreation.png[Repository Creation]
 
-NOTE: Here the user select from the list of repositories (from existing repository),
+NOTE: Here the user select from the list of repositories (from existing repository).
 
-Click the *TMMDoc/Testrepository*, +
+Click the *TMMDoc/Testrepository*. +
 The application opens the *TMMDoc/Testrepository* window displays as shown below, +
 
 image::RepoWindow.png[repository Window]
 
-=== GitHub Repository Cloning and Workflow process
+=== GitHub repository cloning and workflow process
+
+==== Code
 
 Click the *Code* button drop-down, +
-The pop-up window opens as shown below, +
+The pop-up window opens as shown below. +
 
 image::cloning.png[Clone]
 
-*Copy url to clipboard* by clicking the copy to clipboard, +
+*Copy url to clipboard* by clicking the copy to clipboard. +
 
-=== GitHub Repository Cloning in Local System
+=== GitHub repository cloning in local system
 
-In the *Local Drive c* create a folder with the name as *Work*, +
+In the *Local Drive c* create a folder with the name as *Work*. +
 
 image::Folder.png[Creating Folder]
 
@@ -131,7 +133,7 @@ Enter the command *git push*, the command prompt displays the confirmation messa
 image::push.png[push Changes]
 
 The git push command displays the confirmation message, +
-Once the *Push* command is executed, the user can check the changes in the *GitHub Repository* by clicking the *Commits* button, +
+Once the *Push* command is executed, the user can check the changes in the *GitHub Repository*. +
 
 image::GitCommit.png[git Commit]
 
@@ -148,20 +150,3 @@ The application opens the *Pull request* window as shown below, +
 image::Pullrequestfinal.png[pull request]
 
 Select the *Reviewer* from the list.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
