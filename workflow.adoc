@@ -98,7 +98,7 @@ image::Status.png[Status Check]
 
 image::AsciiEditor.png[AsciiDoc Editor]
 
-The application opens the *AsciiDoc* file in the *Visual Studio Code* as shown below. +
+The application opens the *visual studio code* file in the *Visual Studio Code* as shown below. +
 
 image::AsciiEditor1.png[asciDoc Editor]
 
@@ -108,7 +108,7 @@ The *Workspace Trust* pop-up window opens as shown below. +
 image::Trust.png[Trust Workspace]
 
 * The user can view in the *Restricted Mode* option, click the *Trust* button. +
-While clicking the *Trust* button, the AsciiDoc Editor opens, based on the *Branch Name* created by the user. +
+While clicking the *Trust* button, the visual studio opens, based on the *Branch Name* created by the user. +
 
 image::BranchName.png[branch Name]
 
