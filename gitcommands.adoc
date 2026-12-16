@@ -1,0 +1,28 @@
+= Git command and their functionalities
+
+[cols="1,2,3"]
+
+|===
+
+|*S.no*|*Command*|*Functionalities*
+
+|1|*_git clone<url>_*|*Cloning* is the process of downloading a GitHub repository to your local computer.
+
+|2|*_git sw -c<branch Name>_*|Creating the *new branch* in git to work on the changes separetly from the main branch.
+
+|3|*_git sw_*|Git switch command is used to *Switch one branch to another branch*.
+
+|4|*_git br_*|Git branch command is used to, the view the *list of branches are available in the repository*.
+
+|5|*_code ._*|The code command is used to open the *Visual studio code*.
+
+|6|*_bento_*|The bento is the tool is used to *compile the Ascii(.adoc) files into the HTML output*.
+
+|7|*_git add ._*|This command is used to stage all *new, modified, and deleted files in the current directory and its subdirectories for the next commit*.
+
+|8|*_git commit -m"updated message"_*|This help the users to understand what was updated in the document.
+
+|9|*_git push_*|The git push command is used to *upload committed changes from the local repository to the remote repository(GitHub)*. 
+
+|10|*_git sw main_*|This command is used to *switch to the main branch*.
+|===
