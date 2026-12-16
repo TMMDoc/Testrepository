@@ -1,0 +1,286 @@
+= Asciisyntax
+:icons: font
+
+== Text Formatting
+=== Bold
+
+TIP: No matter which syntax we use, we must place the correct syntax in the appropriate location to get the desired output.
+
+----
+The *Tyre* needs regular air pressure to work properly.
+----
+
+[%collapsible]
+.Click here to view the result.
+====
+The *Tyre* needs regular air pressure to work properly.
+====
+
+=== Italic
+[%hardbreaks]
+----
+The _Wheels_ help the vehicle move _smoothly on the road_.
+----
+
+[%collapsible]
+.Click here to view the result.
+====
+The _Wheels_ help the vehicle move _smoothly on the road_.
+====
+
+=== Manospaced
+----
+The `Brakes help the car stop safely`.
+----
+
+[%collapsible]
+.Click here to view the result.
+====
+The `Brakes help the car stop safely`.
+====
+
+=== Highlight
+----
+The #Suspension# system keeps the vehicle stable on rough roads.
+----
+
+[%collapsible]
+.Click here to view the result.
+====
+The #Suspension# system keeps the vehicle stable on rough roads.
+====
+
+=== Bulletin(Unordered Lists)
+[%hardbreaks]
+----
+Regular automobile maintenance helps keep the vehicle safe and in good condition.  
+* Check the engine regularly.
+** Maintain proper tyre pressure.
+*** Inspect the brakes for safety.
+. Keep the battery clean.
+.. Check the headlights and indicators.
+... Replace worn-out parts when necessary.
+----
+
+[%collapsible]
+[%hardbreaks]
+.Click here to view the result.
+====
+Regular automobile maintenance helps keep the vehicle safe and in good condition. 
+
+* Check the engine regularly.
+** Maintain proper tyre pressure.
+*** Inspect the brakes for safety.
+. Keep the battery clean.
+.. Check the headlights and indicators.
+... Replace worn-out parts when necessary.
+====
+
+== Tables
+[%hardbreaks]
+
+TIP: Based on the *number of columns and rows* you need, you can set the required values in the syntax to get the desired output.
+
+=== Build a Basic Table
+
+NOTE: Here, we use only *3 columns and 3 *rows*.
+
+[cols="1,2,3"]
+----
+|*Vehicle* |*Maintenance* |*Frequency*
+|Engine	|Check engine oil	|Monthly
+|Tyres	|Check tyre pressure |Weekly
+|Brakes	|Inspect brake pads	|Monthly
+----
+
+[%collapsible]
+.Click here to view the result.
+
+====
+|===
+|*Vehicle* |*Maintenance* |*Frequency*
+|Engine	|Check engine oil	|Monthly
+|Tyres	|Check tyre pressure |Weekly
+|Brakes	|Inspect brake pads	|Monthly
+|===
+====
+
+=== Add a Title to a Table
+
+[cols="1,2,3"]
+----
+.Vehicle Maintenance Schedule
+|*Vehicle* |*Maintenance* |*Frequency*
+|Engine	|Check engine oil	|Monthly
+|Tyres	|Check tyre pressure |Weekly
+|Brakes	|Inspect brake pads	|Monthly
+----
+
+[%collapsible]
+
+[%autowidth, cols="1,2,3"]
+
+.*Vehicle Maintenance Schedule*
+
+====
+|===
+|*Vehicle* |*Maintenance* |*Frequency*
+|Engine	|Check engine oil	|Monthly
+|Tyres	|Check tyre pressure |Weekly
+|Brakes	|Inspect brake pads	|Monthly
+|===
+====
+
+=== Modify the label of an individual table using caption
+
+[cols="1,2,3"]
+----
+.Vehicle Maintenance Schedule
+|*Vehicle* |*Maintenance* |*Frequency*
+|Engine	|Check engine oil	|Monthly
+|Tyres	|Check tyre pressure |Weekly
+|Brakes	|Inspect brake pads	|Monthly
+----
+
+[%collapsible]
+
+[caption="Table A."]
+
+.Vehicle Maintenance Schedule
+
+[cols="1,2,3", width=80%]
+
+====
+|===
+|Vehicle |Maintenance |Frequency
+
+|Engine |Check engine oil |Monthly
+|Tyres |Check tyre pressure |Weekly
+|===
+====
+
+=== Assign footer to the last row
+
+[cols="1,2,3"]
+----
+.Vehicle Maintenance Schedule
+|*Vehicle* |*Maintenance* |*Frequency*
+|Engine	|Check engine oil	|Monthly
+|Tyres	|Check tyre pressure |Weekly
+|Brakes	|Inspect brake pads	|Monthly
+----
+
+[%collapsible]
+
+[options="footer"]
+
+[cols="1,2,3"]
+
+====
+|===
+|*Vehicle* |*Maintenance* |*Frequency*
+|Engine	|Check engine oil	|Monthly
+|Tyres	|Check tyre pressure |Weekly
+|Brakes	|Inspect brake pads	|Monthly
+|===
+====
+
+== Align Content by cell
+
+=== Horizontal alignment operators
+
+==== Center content horizontally in a cell
+
+----
+|===
+|Detailed Explanation	|Concept 
+^|The automobile industry is responsible for designing, manufacturing, assembling, selling, and maintaining vehicles such as cars, buses, trucks, motorcycles, and electric vehicles.
+|Automobile Industry
+
+|===
+----
+
+[%collapsible]
+
+====
+|===
+|Detailed Explanation	|Concept 
+^|The automobile industry is responsible for designing, manufacturing, assembling, selling, and maintaining vehicles such as cars, buses, trucks, motorcycles, and electric vehicles.
+|Automobile Industry
+|===
+====
+
+==== Center content horizontally in spanned columns and duplicated cells
+
+----
+|===
+|Automobile Components |Detailed Explanation
+2+^|The automobile engine generates power to move the vehicle. It converts fuel energy into mechanical energy.
+2*^|The braking system helps reduce vehicle speed and stop the vehicle safely. It ensures the safety of the driver and passengers.
+|===
+----
+
+[%collapsible]
+====
+|===
+|Automobile Components |Detailed Explanation
+2+^|The automobile engine generates power to move the vehicle. It converts fuel energy into mechanical energy.
+2*^|The braking system helps reduce vehicle speed and stop the vehicle safely. It ensures the safety of the driver and passengers.
+|===
+====
+
+== URLs and Links
+[%hardbreaks]
+The text the reader clicks to navigate to that target is referred to as the link text. 
+----
+https://github.com/
+----
+
+[%collapsible]
+.Click here to view the result.
+
+====
+https://github.com/
+====
+
+== Cross References
+[%hardbreaks]
+
+----
+A link to another location within the current document or in another  document is called a cross reference.
+----
+
+[%collapsible]
+.Click here to view the result.
+
+====
+xref:asciisyntax#_cross_references[Click here]to view the cross reference.
+====
+
+== Admonitions
+
+----
+NOTE: This s a note admonition. +
+
+TIP: This is a tip admonition. +
+
+IMPORTANT: This is an important admonition. +
+
+CAUTION: This is a caution admonition. +
+
+WARNING: This is a warning admonition.
+----
+
+[%collapsible]
+
+====
+NOTE: This s a *note* admonition. +
+
+TIP: This is a *tip* admonition. +
+
+IMPORTANT: This is an *important* admonition. +
+
+CAUTION: This is a *caution* admonition. +
+
+WARNING: This is a *warning* admonition.
+====
