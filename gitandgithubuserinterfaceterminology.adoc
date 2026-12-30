@@ -3,21 +3,25 @@
 :icons: font
 
 == Git
-Git is a distributed *Version Control System* *(VCS)* that allows multiple developers to work on a project simultaneously. It tracks *changes to files and enables collaboration through branching and merging*.
+
+* Git is a distributed *Version Control System* *(VCS)* that allows multiple developers to work on a project simultaneously. +
+* It tracks *changes to files and enables collaboration through branching and merging*.
 
 == Github
-Github is an online platform used to *store*, *manage, and share source code*. It helps developers work together on *projects* and *track changes in their files*.
+
+* Github is an online platform used to *store*, *manage, and share source code*. It helps developers work together on *projects* and *track changes in their files*.
 
 == Difference between Git and Github
 
+[%autowidth, cols="1,2,3"]
 |===
-|*Git* |*Github*
+|*S.No*|*Git* |*Github*
 
-|Git is a version control system.|Github is an online platform.
+|1|Git is a version control system.|Github is an online platform.
 
-|It allows writers to track changes in their files.|It allows developers to store and manage their code.
+|2|It allows writers to track changes in their files.|It allows developers to store and manage their code.
 
-|It is used to create the branches.|It is used for code review purposes. +
+|3|It is used to create the branches.|It is used for code review purposes.
 |===
 
 == Detailed UI for Git and Github
@@ -25,29 +29,36 @@ Github is an online platform used to *store*, *manage, and share source code*. I
 image::aboutfilename.png[TmmDoc]
 
 === Code
+
 It displays the *list of files*.
 
 NOTE: Here by default the *Code* tab is selected, the user can view the details of the repository.
 
-In the *Code* tab, the user can perform the *Clone* option by click the *Code* button drop-down. +
-xref:workflow#_code[*Click here*] to know more the detailed functionality for *Code*. + 
-The pop-up window opens as shown below. +
+In the *Code* tab, the user can perform the *Clone* option by click the *Code* button drop-down.
+
+xref:workflow#_code[*Click here*] to know more the detailed functionality for *Code*.
+
+The pop-up window opens as shown below.
 
 image::clone.png[Clone]
 
-==== 1. Main
-It displays the list of *Branches*. +
-Click the *main* drop-down, the pop-up window opens as shown below. +
-The user can select the *main* branch from the list of branches. +
+=== Main
+
+It displays the list of *Branches*.
+
+Click the *main* drop-down, the pop-up window opens as shown below.
+
+The user can select the *main* branch from the list of branches.
 
 image::branches.png[branches]
 
-Select the required *branch* from the list of branches, the user can view the *Total number of the branches created*.  +
+Select the required *branch* from the list of branches, the user can view the *Total number of the branches created*.
 
-NOTE: For example here the total number of branches are *12 Branches*. +
+NOTE: For example here the total number of branches are *12 Branches*.
 
-==== 2. Branches
-In the git respository, the user need to work in the separate working area is called *branch*. +
+=== Branches
+
+In the git respository, the user need to work in the separate working area is called *branch*.
 
 NOTE: As a writer, you should not work directly in the main folder.
 
@@ -55,24 +66,28 @@ While clicking the branch button, the list of the branches are displayed as show
 
 image::listbranches.png[branches]
 
-Click the *New Branch* button, the Create a branch pop-up window is displayed as shown below. +
+Click the *New Branch* button, the Create a branch pop-up window is displayed as shown below.
 
 image::createbranch.png[branch]
 
-Enter the *New branch name*. +
-Click the drop-down and select the *Source*. +
-Click *Create new branch*. +
+Enter the *New branch name*.
+
+Click the drop-down and select the *Source*.
+
+Click *Create new branch*.
 
 NOTE: Although a branch can be created directly in GitHub, creating a new branch through the Command Prompt in the local repository provides a more convenient way to work with local files.
 
-Click the *Add file* drop-down. +
+Click the *Add file* drop-down.
 
 image::addfile.png[addfile]
 
-NOTE: If the user want create the new file, the files pop-up window is displayed in the pop-up the user can create the new file. +
+NOTE: If the user want create the new file, the files pop-up window is displayed in the pop-up the user can create the new file.
 If the upload files option is selected, the user can select the required file from the local drive.
 
-==== 3. Pull Request
+=== Pull Request
+
 Pull Request is a request to *review* and merge your changes into *one branch* to *another branch*.
 
-NOTE: Pull request allows the team members to review and approve the documents. Once the review and approved have completed the files can merge in to the main.
+NOTE: Pull request allows the team members to review and approve the documents. +
+Once the review and approved have completed the files can merge in to the main.

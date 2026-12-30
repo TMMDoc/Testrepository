@@ -85,7 +85,7 @@ TIP: Based on the *number of columns and rows* you need, you can set the require
 
 NOTE: Here, we use only *3 columns and 3 *rows*.
 
-[cols="1,2,3"]
+[%autowidth, cols="1,2,3"]
 ----
 |*Vehicle* |*Maintenance* |*Frequency*
 |Engine	|Check engine oil	|Monthly
@@ -93,6 +93,7 @@ NOTE: Here, we use only *3 columns and 3 *rows*.
 |Brakes	|Inspect brake pads	|Monthly
 ----
 
+[%autowidth, cols="1,2,3"]
 [%collapsible]
 .Click here to view the result.
 
@@ -107,7 +108,7 @@ NOTE: Here, we use only *3 columns and 3 *rows*.
 
 === Add a Title to a Table
 
-[cols="1,2,3"]
+[%autowidth, cols="1,2,3"]
 ----
 .Vehicle Maintenance Schedule
 |*Vehicle* |*Maintenance* |*Frequency*
@@ -133,7 +134,7 @@ NOTE: Here, we use only *3 columns and 3 *rows*.
 
 === Modify the label of an individual table using caption
 
-[cols="1,2,3"]
+[%autowidth, cols="1,2,3"]
 ----
 .Vehicle Maintenance Schedule
 |*Vehicle* |*Maintenance* |*Frequency*
@@ -148,7 +149,7 @@ NOTE: Here, we use only *3 columns and 3 *rows*.
 
 .Vehicle Maintenance Schedule
 
-[cols="1,2,3", width=80%]
+[%autowidth, cols="1,2,3", width=80%]
 
 ====
 |===
@@ -161,7 +162,7 @@ NOTE: Here, we use only *3 columns and 3 *rows*.
 
 === Assign footer to the last row
 
-[cols="1,2,3"]
+[%autowidth, cols="1,2,3"]
 ----
 .Vehicle Maintenance Schedule
 |*Vehicle* |*Maintenance* |*Frequency*
@@ -174,7 +175,7 @@ NOTE: Here, we use only *3 columns and 3 *rows*.
 
 [options="footer"]
 
-[cols="1,2,3"]
+[%autowidth, cols="1,2,3"]
 
 ====
 |===

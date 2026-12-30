@@ -1,9 +1,7 @@
 = Git command and their functionalities
 
-[cols="1,2,3"]
-
+[%autowidth, cols="1,2,3"]
 |===
-
 |*S.no*|*Command*|*Functionalities*
 
 |1|*_git clone<url>_*|*Cloning* is the process of downloading a GitHub repository to your local computer.

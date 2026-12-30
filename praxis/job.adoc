@@ -1,0 +1,248 @@
+= Job
+:imagesdir: img
+:icons: font
+
+Jobs are used to capture and track customer orders. +
+
+* Typically, a job contains a collection of parts with varying quantities, due dates, priorities, and part order.
+
+[[creating-a-job]]
+== Creating a Job
+
+To create a job in Praxis. +
+
+. In window search option, type *Praxis* and select the application from search results.
+
+image::search.png[search]
+
+The praxis application opens as shown below. +
+
+image::praxis.png[Praxis Application]
+
+[start=2]
+. To create a job, click *library* icon. +
+. The list of available *Parts* is displayed, Select the required part from the list as shown below.
+
+image::job.png[Job List]
+
+[start=4]
+. Right-click to open Part panel. +
+. Click *New.....* option to create a new job. +
+
+image::createjob.png[Create Job]
+
+[start=6]
+. Click *Job* option from the list.
+
+A *New Job* pop-up window is displayed as shown below.
+
+image::newjob.png[new job]
+[start=7]
+. Type *Job Ref.*, *Comments*, Click drop-down and select *Customer*. +
+
+NOTE: The user can enter the required quantity in the *Qty.* field. They can select the *Due on* date using the date picker. +
+ When they click the *Priority* field, a pop-up window opens, allowing them to select their preferred priority. +
+image:priority.png[Priority] +
+The system automatically fetches the Material and Flat size details. If they need to change the  *PartOrder*, they can enter the desired order accordingly. +
+The user can select all jobs or choose specific jobs or multiple job, by selecting required checkboxes.
+
+[start=8]
+. Click required *Job* by clicking the required checkboxes. +
+. Click *Ok*.
+
+The selected job details get displayed in job panel as shown below.
+
+image::jobdetails.png[Job Panel]
+
+* Right-click on the job panel.
+
+The application opens.
+[start=10]
+. Click *Plan Job*.
+
+image::new.png[new job plan]
+
+== Job View
+
+The different views available in the Job view, including Jobs, Parts, Nests, Edit, Simulate and Export.
+
+* Jobs are displayed in tiles view, where each job is displayed with basic properties like *Job ID, Job Ref, Customer name, Total parts, Due Date, Job status bar* etc.
+
+=== Viewing the job details
+
+[start=1]
+. Click *active* icon, the user can view the selected job details in active tab.
+
+image::active.png[active]
+
+NOTE: Each job tile also displays part images in a stacked card format. +
+You can scroll through all parts in a job using the mouse wheel.
+
+[%autowidth, cols="1,2"]
+|===
+|*Job Priority*|*Colour Description*
+|_Orange_ image:orange.png[Orange]|_Urgent_
+|_Yellow_ image:yellow.png[Yellow]|_High_
+|_No Colour_ image:nocolour.png[No Colour]|_Normal_
+|_Dark Grey_ image:darkgrey.png[Dark Grey]|_Low_
+|===
+
+=== Tooling Status
+
+* In Praxis, each part tile visually indicates the tooling status of that part for all available machines. +
+* This helps users quickly see which machines a part is tooled for, and whether the tooling is ready, requires review, or is missing.
+
+[%autowidth, cols="1,2"]
+|===
+|*Machine Icon*|*Description*
+|image:laser.png[png]|Laser Cutting Machine
+|image:punching.png[punching]|Punching Machine
+|image:bending.png[bending]|Press Brake Machine
+|image:panelbrake.png[brake]|Panel Brake Machine
+|===
+
+[%autowidth, cols="1,2"]
+|===
+|*Tooling Status Icon*|*Description*
+|image:ok.png[ok]|Tooling Ready
+|image:review.png[review]|Tooling has warnings
+|image:untooled.png[untool]|Tooling has errors
+|image:notassigned.png[notassigned]|Tooling not available
+|===
+
+[%autowidth, cols="1,2"]
+|===
+|*Order Status*|*Description*
+|image:notready.png[notready]|Not ready
+|image:ready.png[ready]|Ready
+|image:bendplanned.png[bendplanned]|Bend Planned
+|image:cuttingqueue.png[cuttingqueue]|Cutting Queue
+|image:bendingqueue.png[bendingqueue]|Bending Queue
+|image:done.png[done]|Done(Mark Completed)
+|===
+
+== Bend Plan
+
+A Bend Plan defines how parts are distributed across available bending machines.
+
+NOTE: Bend Plan for 1 part (20 units).
+
+[start=1]
+
+. After planning, the job status is updated to Bend Planned for a total of 20 units. The work steps are updated with the assigned bending machines and part quantities.
+
+image::bend.png[Bend Plan]
+[start=2]
+
+. Click *Run Interactive Nesting* to initiate the interactive nesting process for the selected job. 
+
+To learn more, see <<interactive-nesting,Click here>>.
+
+[[interactive-nesting]]
+== Interactive Nesting
+
+Interactive nesting can be used to create a nest plan for a single part, a few parts from a job, a single job, or multiple jobs. It allows you to select machines and materials, set sheet parameters, and review the nesting results interactively.
+
+The Interacting Nesting windows opens as shown below.
+
+* By default, the interactive nesting window switches to *Select Machine & Material*.
+
+* Machines are shown with color bars indicating available production load.
+
+* Under each machine, selected Parts are grouped with their Raw-Material (Parts/Total Quantity).
+
+* You can filter sheets to show All Sheets, Standard Sheets, or Remnant Sheets.
+
+* Click *Next*.
+
+image::nest.png[nest]
+
+* Pick All (F5) includes all parts for nesting, or you can manually pick priority parts and adjust part quantities as shown below.
+
+* Click *Next*.
+
+image::manual.png[Manual Nesting]
+
+Nesting starts and part nested in sheet are updated with *blue color* status.
+
+* <<Nest Management,Click here>> to view the nested parts in detail.
+
+image::blue.png[Part Nested in Sheet]
+
+* Click *next* to save the adapted or compacted layout.
+
+image::save.png[Save Layout]
+
+[[nest-management]]
+== Nest Management
+
+Nest Management allows users to manage and review all the nests created for a job. Users can view nest details, edit nest layouts, and track the status of each nest.
+
+* Nests are displayed in a list or tile view with basic properties like *Nest ID, Job ID, Machine, Material, Status* etc.
+
+=== Layout View
+
+Selecting the nests option shows a list of all nests in the currently selected job.
+
+image::nesting.png[nesting]
+
+Once the job has been nested, double-click on it to view the nesting details.
+
+image::details.png[details]
+
+Once the job has been nested, right-click on it to open the pop-up menu.
+
+image::machine.png[machine]
+* Click *Send to Machine* to send the selected nest to the chosen machine for processing.
+
+The pop-up window is displayed as shown below.
+
+image::yes.png[Send to Machine Confirmation]
+* Click *Yes* to confirm sending the nest to the machine. +
+* The nest is now sent to the machine for processing. +
+* Once the job has been sent to the machine, the pop-up window is displayed as shown below.
+
+image::mark.png[Job Sent to Machine Confirmation]
+* Click *Mark Complete...* to mark the job as completed.
+* Selecting the *Mark Complete* option sends the job to the machine, and its status changes to *Bending Queue* as shown below.
+
+image::queue.png[Bending Queue]
+
+=== Mark Complete
+Once the nest is processed on the machine, right-click the part and select *Mark complete* as shown below.
+
+image::complete.png[Mark Complete]
+* The pop-up window is displayed as shown below.
+
+image::part.png[Mark Complete Confirmation]
+
+* Click *Yes* to confirm marking the part as complete.
+* The part is now marked as complete and its status is updated accordingly as shown below.
+
+image::green.png[Part Marked as Complete]
+
+== Import Jobs
+
+Import Jobs allows users to bring in job data from external sources into the system. Users can import jobs using various file formats such as CSV, Excel, or XML.
+
+To upload the job data, follow these steps.
+[start=1]
+
+. Click *Open* button.
+
+image::open.png[Open Button]
+[start=2]
+
+. The application opens as shown below.
+
+image::import.png[Import Jobs Window]
+
+Select the required job data file from the local drive and click *Open* to import it into the system.
+
+image::importjob.png[Imported Job]
+
+Once the job is imported from the local drive, its details are displayed in the Job section as shown below.
+
+image::activejobs.png[Active Jobs]
+
+Once all the jobs have been uploaded, <<creating-a-job,click here>> to view the following details of the jobs.
