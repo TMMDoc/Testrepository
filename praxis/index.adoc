@@ -1,0 +1,7 @@
+= Praxis
+ 
+Praxis simplifies the sheet-metal manufacturing process by managing design, programming, and production activities on a single platform.
+
+== Introduction
+
+In Praxis, we will learn how to create and import a job, nest it, and send it to the machine.

@@ -1,0 +1,3 @@
+= Assembly
+
+Assembly in the Praxis framework refers to the process of combining various parts to form a complete system or application. It involves defining how individual components interact, ensuring proper integration, and managing dependencies to achieve a cohesive and functional assembly.

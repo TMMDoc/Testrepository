@@ -1,0 +1,3 @@
+= Parts
+
+Parts represent the individual components or elements that make up a system or application within the Praxis framework. They encapsulate specific functionality or data, allowing for modular and organized development.
